@@ -31,6 +31,9 @@ endif()
 if(DMGPIO_MCU_SERIES STREQUAL "esp32s3")
     set(COMMON_SOURCES esp32s3/esp32s3_gpio.c)
 endif()
+if(DMGPIO_MCU_SERIES STREQUAL "esp32p4")
+    set(COMMON_SOURCES esp32p4/esp32p4_gpio.c)
+endif()
 
 #
 #   dmod_add_library - create a library module
